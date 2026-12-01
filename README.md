@@ -7,7 +7,7 @@ A bilingual consulting website, rooted in Quito and organized around **three ser
 
 3. **Digital development** — Jay Oliver develops geospatial applications, dashboards, and bilingual websites. The [digital project showcase](services.html#digital) includes PredioAI and ObraMétrica.
 
-**Public site:** https://jayjayanton.github.io/Yuyay-Analytics-/
+**Public site:** https://jayjayanton.github.io/Meridian-Insights/
 
 ## Design and content
 
