@@ -1,19 +1,21 @@
-# Yuyay Analytics
+# Meridian Insights
 
-A bilingual consulting website, rooted in Quito and organized around **two complementary practices**:
+A bilingual consulting website, rooted in Quito and organized around **three service areas**:
 
 1. **Evaluation & impact** — led by Clemencia Vela, MSc. Independent programme evaluation, climate adaptation, biodiversity, stakeholder insight and institutional learning.
-2. **Data, geospatial & software** — led by Jay Oliver. Data engineering, machine learning, remote sensing, GIS and analytical applications.
+2. **Data & geospatial analytics** — led by Jay Oliver. Data engineering, machine learning, remote sensing, GIS and analytical applications.
+
+3. **Digital development** — Jay Oliver develops geospatial applications, dashboards, and bilingual websites. The [digital project showcase](services.html#digital) includes PredioAI and ObraMétrica.
 
 **Public site:** https://jayjayanton.github.io/Yuyay-Analytics-/
 
 ## Design and content
 
-The shared design system lives in `css/site.css`; the whole site uses **midnight navy, cobalt, pale blue and warm amber** to avoid resembling PredioAI's green identity.
+The shared design system lives in `css/site.css`; the whole site uses **midnight navy, cobalt, pale blue and copper** to avoid resembling PredioAI's green identity.
 
 - `index.html`: clear offering, outcomes, selected evidence and people.
 - `services.html`: six tightly defined service capabilities and practical delivery methods.
-- `projects.html` and `js/projects.js`: searchable bilingual case library. Case roles are attributed to individuals and not automatically presented as Yuyay institutional clients.
+- `projects.html` and `js/projects.js`: searchable bilingual case library. Case roles are attributed to individuals and not automatically presented as Meridian Insights institutional clients.
 - `about.html`: two principal profiles and master CV links.
 - `publications.html`: research and reports with author/role credit.
 - `countries.html`: concise regional experience (not current office locations).
@@ -41,6 +43,6 @@ GitHub Actions runs these checks after commits. The master PDF workflow renders,
 
 ## Attribution and privacy
 
-The projects showcase individual prior professional experiences, academic research and independent software. **They do not imply that UN bodies, universities, agencies or employers are current clients of Yuyay Analytics.**
+The projects showcase individual prior professional experiences, academic research and independent software. **They do not imply that UN bodies, universities, agencies or employers are current clients of Meridian Insights.**
 
 PredioAI is credited to Jay Oliver as creator and sole developer. The site links to the live application, not its source repository.

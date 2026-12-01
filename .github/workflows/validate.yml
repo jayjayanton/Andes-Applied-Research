@@ -1,4 +1,4 @@
-name: Validate Yuyay Analytics website
+name: Validate Meridian Insights website
 on:
   push:
     branches: [main, redesign-analytics-2026]
