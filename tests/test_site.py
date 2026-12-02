@@ -5,7 +5,7 @@ import re
 import unittest
 
 ROOT=Path(__file__).resolve().parents[1]
-PAGES=["index.html","services.html","projects.html","about.html","contact.html","publications.html","countries.html"]
+PAGES=["index.html","services.html","projects.html","about.html","contact.html","publications.html","countries.html","evaluation-notes.html"]
 
 class Links(HTMLParser):
     def __init__(self):
