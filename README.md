@@ -1,20 +1,29 @@
 # Andes Applied Research
 
-A bilingual consulting website, rooted in Quito and organized around **three service areas**:
+A bilingual consulting website, rooted in Quito and organized around **four service areas**:
 
-1. **Evaluation & impact** — led by Clemencia Vela, MSc. Independent programme evaluation, climate adaptation, biodiversity, stakeholder insight and institutional learning.
-2. **Data & geospatial analytics** — led by Jay Oliver. Data engineering, machine learning, remote sensing, GIS and analytical applications.
+1. **Evaluation & impact** — led by Clemencia Vela, MSc. Independent programme evaluation, environmental advisory, institutional strengthening, stakeholder insight and learning.
+2. **Data & geospatial analytics** — led by Jay Oliver. Data engineering, machine learning, remote sensing and GIS, including database cleanup and organization around users' needs. We review duplicate and inconsistent records, standardize fields, consolidate sources and document the resulting structure. Deliverables can include a data dictionary and practical search, filter and export views.
+3. **Digital development & workflow automation** — led by Jay Oliver. We develop geospatial applications, dashboards and bilingual websites, and automate recurring data intake, record updates, validation and report generation. Workflows include agreed review steps, operating instructions and a handover to the team. The [digital project showcase](services.html#digital) includes PredioAI and ObraMétrica.
+4. **Document writing & production** — we write, edit and structure reports, proposals, executive summaries, standard operating procedures and user manuals. We organize source material, refine language and apply consistent formatting, with editable files, final PDFs and reusable templates as agreed.
 
-3. **Digital development** — Jay Oliver develops geospatial applications, dashboards, and bilingual websites. The [digital project showcase](services.html#digital) includes PredioAI and ObraMétrica.
+Each engagement is scoped to the client's information, tools, intended audience and maintenance needs.
 
 **Public site:** https://jayjayanton.github.io/Andes-Applied-Research/
+
+## Servicios en español
+
+- **Evaluación y asesoría:** evaluamos programas, analizamos impactos ambientales y apoyamos el fortalecimiento institucional y el aprendizaje.
+- **Datos y análisis geoespacial:** depuramos y organizamos bases de datos, revisamos duplicados, estandarizamos campos e integramos fuentes. Según las necesidades del equipo, entregamos un diccionario de datos y herramientas de consulta, filtrado y exportación, además de análisis estadístico, SIG y teledetección.
+- **Desarrollo digital y automatización:** desarrollamos sitios web, aplicaciones y tableros; automatizamos la recepción de datos, las actualizaciones, las validaciones y los informes periódicos. Incorporamos pasos de revisión, documentación y una entrega guiada al equipo.
+- **Redacción y elaboración de documentos:** redactamos y revisamos informes, propuestas, resúmenes ejecutivos, procedimientos operativos y manuales. Organizamos el contenido y su presentación, con archivos editables, versiones finales en PDF y plantillas reutilizables según el alcance acordado.
 
 ## Design and content
 
 The shared design system lives in `css/site.css`; the whole site uses **midnight navy, cobalt, pale blue and copper** to avoid resembling PredioAI's green identity.
 
 - `index.html`: clear offering, outcomes, selected evidence and people.
-- `services.html`: six tightly defined service capabilities and practical delivery methods.
+- `services.html`: four service areas, with explicit coverage of document writing, workflow automation, database cleanup and organization, and practical delivery methods.
 - `projects.html` and `js/projects.js`: searchable bilingual case library. Case roles are attributed to individuals and not automatically presented as Andes Applied Research institutional clients.
 - `about.html`: two principal profiles and master CV links.
 - `publications.html`: research and reports with author/role credit.
