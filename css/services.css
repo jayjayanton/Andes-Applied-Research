@@ -1,0 +1,184 @@
+/* Shared layout for the three practices on the Services page. */
+.services-page {
+  --service-rule: #d3dbe4;
+  --service-accent: #93482d;
+  color: #142943;
+  background: #fff;
+}
+
+.services-page .services-hero {
+  padding: clamp(3rem, 6vw, 5.25rem) 0;
+  background: #142943;
+}
+
+.services-hero::after {
+  display: none;
+}
+
+.services-hero h1 {
+  font-family: Georgia, serif;
+  font-weight: 400;
+}
+
+.services-hero p {
+  max-width: 62ch;
+}
+
+.service-nav,
+.practice-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem 1.25rem;
+}
+
+.service-nav {
+  margin-top: 1.75rem;
+}
+
+.service-jump {
+  padding: .6rem 1rem;
+  border: 1px solid #91a3b6;
+  border-radius: .45rem;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 650;
+}
+
+.service-jump:hover,
+.service-jump:focus-visible {
+  background: #fff;
+  color: #142943;
+}
+
+.service-practice {
+  padding: clamp(2.75rem, 5vw, 4.5rem) 0;
+  border-bottom: 1px solid var(--service-rule);
+}
+
+.service-practice[id="analytics"],
+.service-process {
+  background: #f4f6f8;
+}
+
+.practice-heading {
+  margin-bottom: 1.75rem;
+}
+
+.practice-heading h2,
+.service-process h2 {
+  margin: 0 0 .5rem;
+  font: 400 clamp(1.95rem, 3.7vw, 3rem)/1.12 Georgia, serif;
+  letter-spacing: -.035em;
+}
+
+.practice-lead {
+  margin: 0 0 .6rem;
+  color: var(--service-accent);
+  font-weight: 700;
+}
+
+.practice-intro {
+  max-width: 72ch;
+  margin: 0;
+  color: var(--muted);
+}
+
+.practice-columns {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 6fr);
+  gap: clamp(2rem, 5vw, 4.5rem);
+}
+
+.practice-columns h3 {
+  margin: 0;
+  padding: 1rem 0 .35rem;
+  border-top: 2px solid var(--service-accent);
+  font-size: 1.15rem;
+}
+
+.practice-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.practice-list li {
+  padding: .85rem 0;
+}
+
+.practice-list li + li {
+  border-top: 1px solid var(--service-rule);
+}
+
+.practice-list p {
+  margin: 0;
+  color: #394a5c;
+}
+
+.practice-list strong {
+  color: #142943;
+}
+
+.practice-list a {
+  display: inline-block;
+  margin-top: .4rem;
+  font-size: .94rem;
+}
+
+.practice-links {
+  margin-top: 1.45rem;
+}
+
+.practice-list .project-example {
+  display: grid;
+  grid-template-columns: clamp(6rem, 12vw, 10rem) 1fr;
+  align-items: start;
+  gap: 1rem;
+}
+
+.project-thumb {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border: 1px solid var(--service-rule);
+  border-radius: .4rem;
+}
+
+.service-process {
+  padding: clamp(2.75rem, 5vw, 4.5rem) 0;
+}
+
+.service-process ol {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin: 1.75rem 0;
+  padding: 0;
+  list-style: none;
+}
+
+.service-process li {
+  border-top: 2px solid var(--service-rule);
+  padding-top: .85rem;
+}
+
+.service-process h3 {
+  font-size: 1.1rem;
+}
+
+.service-process p {
+  margin: 0;
+  color: var(--muted);
+}
+
+@media (max-width: 800px) {
+  .practice-columns { grid-template-columns: 1fr; gap: 1.35rem; }
+  .service-process ol { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 480px) {
+  .service-nav { flex-direction: column; align-items: stretch; }
+  .service-process ol { grid-template-columns: 1fr; gap: 1rem; }
+  .practice-list .project-example { grid-template-columns: 1fr; gap: .75rem; }
+  .project-thumb { width: min(100%, 20rem); aspect-ratio: 2.05; }
+}
