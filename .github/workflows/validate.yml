@@ -1,4 +1,4 @@
-name: Validate Meridian Insights website
+name: Validate Andes Applied Research website
 on:
   push:
     branches: [main, redesign-analytics-2026]

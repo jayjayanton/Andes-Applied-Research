@@ -1,13 +1,13 @@
-name: Export Meridian Insights logo assets
+name: Export Andes Applied Research logo assets
 on:
   push:
     branches: [main]
     paths:
-      - "images/meridian-logo.svg"
-      - "images/meridian-logo-light.svg"
-      - "images/meridian-mark.svg"
+      - "images/andes-logo.svg"
+      - "images/andes-logo-light.svg"
+      - "images/andes-mark.svg"
       - "tools/export_logo.py"
-      - ".github/workflows/export-meridian-logo.yml"
+      - ".github/workflows/export-andes-logo.yml"
   workflow_dispatch:
 permissions:
   contents: write
@@ -27,8 +27,8 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add images/meridian-presentation.png images/meridian-profile.png images/meridian-social.png
+          git add images/andes-presentation.png images/andes-profile.png images/andes-social.png
           if ! git diff --cached --quiet; then
-            git commit -m "Refresh Meridian Insights brand exports"
+            git commit -m "Refresh Andes Applied Research brand exports"
             git push origin HEAD:main
           fi

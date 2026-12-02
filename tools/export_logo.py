@@ -19,6 +19,6 @@ def on_background(source, size, max_art_size, background):
     return canvas
 
 if __name__ == "__main__":
-    on_background("meridian-logo-light.svg", (1200, 630), (840, 330), "#142943").save(IMAGES / "meridian-social.png", optimize=True)
-    on_background("meridian-logo.svg", (1600, 540), (1480, 450), "white").save(IMAGES / "meridian-presentation.png", optimize=True)
-    on_background("meridian-mark.svg", (800, 800), (640, 640), "white").save(IMAGES / "meridian-profile.png", optimize=True)
+    on_background("andes-logo-light.svg", (1200, 630), (840, 330), "#142943").save(IMAGES / "andes-social.png", optimize=True)
+    on_background("andes-logo.svg", (1600, 540), (1480, 450), "white").save(IMAGES / "andes-presentation.png", optimize=True)
+    on_background("andes-mark.svg", (800, 800), (640, 640), "white").save(IMAGES / "andes-profile.png", optimize=True)

@@ -1,8 +1,8 @@
 /* Shared navigation and full-site language switch. No third-party dependencies. */
 (()=>{"use strict";
-const KEY="meridian-preferred-language";
+const KEY="andes-applied-research-preferred-language";
 const siteDirectory = new URL(".", location.href).pathname;
-function readPreference(){const specified=new URLSearchParams(location.search).get("lang");if(specified==="es"||specified==="en")return specified;try{const saved=localStorage.getItem(KEY) || localStorage.getItem("yuyay-preferred-language");if(saved==="es"||saved==="en")return saved}catch(e){}return "en"}
+function readPreference(){const specified=new URLSearchParams(location.search).get("lang");if(specified==="es"||specified==="en")return specified;try{const saved=localStorage.getItem(KEY) || localStorage.getItem("meridian-preferred-language") || localStorage.getItem("yuyay-preferred-language");if(saved==="es"||saved==="en")return saved}catch(e){}return "en"}
 function translate(lang){
  document.documentElement.lang=lang;
  document.querySelectorAll("[data-en][data-es]").forEach(el=>{el.textContent=el.dataset[lang]});
@@ -13,7 +13,7 @@ function translate(lang){
  const toggle=document.querySelector("#language-toggle");if(toggle){toggle.textContent=lang==="en"?"ES":"EN";toggle.setAttribute("aria-label",lang==="en"?"Cambiar a español":"Switch to English");toggle.setAttribute("title",lang==="en"?"Cambiar a español":"Switch to English")}
  document.querySelectorAll("a[href]").forEach(a=>{const h=a.getAttribute("href");if(!h||/^(mailto:|tel:|javascript:|#)/i.test(h))return;try{const url=new URL(h,location.href);if(url.origin!==location.origin||new URL(".",url).pathname!==siteDirectory||!url.pathname.endsWith(".html"))return;url.searchParams.set("lang",lang);a.setAttribute("href",url.pathname+url.search+url.hash)}catch(e){}});
  try{localStorage.setItem(KEY,lang)}catch(e){}
- document.dispatchEvent(new CustomEvent("meridian:lang",{detail:{lang}}));
+ document.dispatchEvent(new CustomEvent("andes:lang",{detail:{lang}}));
 }
 document.addEventListener("DOMContentLoaded",()=>{
  let lang=readPreference();
