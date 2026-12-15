@@ -11,7 +11,7 @@ A bilingual consulting website, rooted in Quito and organized around **three ser
 
 ## Design and content
 
-The shared design system lives in `css/site.css`; the whole site uses **midnight navy, cobalt, pale blue and copper** to avoid resembling PredioAI's green identity.
+The shared design system lives in `css/site.css`; the site pairs the navy and copper of the Andes wordmark with a warm paper background. Source Serif 4 and Public Sans are served locally from `fonts/` under their included SIL Open Font Licenses. The home page uses the existing Cotopaxi panorama and the secondary pages use the corresponding landscape photographs on larger displays.
 
 - `index.html`: clear offering, outcomes, selected evidence and people.
 - `services.html`: six tightly defined service capabilities and practical delivery methods.

@@ -38,6 +38,13 @@ class SiteTests(unittest.TestCase):
                 path=u.path
                 if not path or path in deferred:continue
                 self.assertTrue((ROOT/path).exists(),f"{page}: broken local ref {href}")
+    def test_stylesheet_assets_exist(self):
+        for sheet in (ROOT / "css").glob("*.css"):
+            for url in re.findall(r'url\("([^"]+)"\)', sheet.read_text(encoding="utf-8")):
+                path = urlsplit(url)
+                if not path.scheme and not path.netloc:
+                    self.assertTrue((sheet.parent / path.path).is_file(), f"{sheet.name}: missing {url}")
+
     def test_both_master_cvs(self):
         for page in ["index.html","about.html","contact.html"]:
             data=(ROOT/page).read_text(encoding="utf-8")

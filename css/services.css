@@ -16,7 +16,7 @@
 }
 
 .services-hero h1 {
-  font-family: Georgia, serif;
+  font-family: var(--serif);
   font-weight: 400;
 }
 
@@ -38,7 +38,7 @@
 .service-jump {
   padding: .6rem 1rem;
   border: 1px solid #91a3b6;
-  border-radius: .45rem;
+  border-radius: 0;
   color: #fff;
   text-decoration: none;
   font-weight: 650;
@@ -67,7 +67,7 @@
 .practice-heading h2,
 .service-process h2 {
   margin: 0 0 .5rem;
-  font: 400 clamp(1.95rem, 3.7vw, 3rem)/1.12 Georgia, serif;
+  font: 400 clamp(1.95rem, 3.7vw, 3rem)/1.12 var(--serif);
   letter-spacing: -.035em;
 }
 
@@ -93,7 +93,7 @@
   margin: 0;
   padding: 1rem 0 .35rem;
   border-top: 2px solid var(--service-accent);
-  font-size: 1.15rem;
+  font: 600 1.15rem/1.35 "Public Sans", Arial, sans-serif;
 }
 
 .practice-list {
@@ -141,7 +141,7 @@
   aspect-ratio: 4 / 3;
   object-fit: cover;
   border: 1px solid var(--service-rule);
-  border-radius: .4rem;
+  border-radius: 0;
 }
 
 .service-process {
@@ -163,7 +163,7 @@
 }
 
 .service-process h3 {
-  font-size: 1.1rem;
+  font-size: 1.45rem;
 }
 
 .service-process p {
