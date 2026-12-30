@@ -1,0 +1,58 @@
+"""Check the bilingual service and contact paths without external dependencies."""
+from html.parser import HTMLParser
+from pathlib import Path
+from urllib.parse import parse_qs, urlsplit
+import unittest
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+class Page(HTMLParser):
+    def __init__(self, filename):
+        super().__init__()
+        self.tags = []
+        self.feed((ROOT / filename).read_text(encoding='utf-8'))
+
+    def handle_starttag(self, name, attrs):
+        self.tags.append((name, dict(attrs)))
+
+    def ids(self):
+        return {attrs['id'] for _, attrs in self.tags if 'id' in attrs}
+
+
+class BusinessTests(unittest.TestCase):
+    def test_service_inquiries_have_bilingual_options(self):
+        options = {a['value'] for tag, a in Page('contact.html').tags
+                   if tag == 'option' and a.get('data-en') and a.get('data-es')}
+        linked = set()
+        for name in ['index.html', 'about.html', 'services.html']:
+            for tag, attrs in Page(name).tags:
+                if tag == 'a':
+                    destination = urlsplit(attrs['href'])
+                    if destination.path == 'contact.html':
+                        linked.update(parse_qs(destination.query).get('service', []))
+        self.assertEqual(options, linked)
+        self.assertTrue({'diagnostic', 'reporting', 'automation', 'operations',
+                         'markets', 'locations', 'support', 'evaluation'} <= options)
+
+    def test_internal_fragments(self):
+        pages = {p.name: Page(p.name) for p in ROOT.glob('*.html')}
+        for filename, page in pages.items():
+            for tag, attrs in page.tags:
+                if tag != 'a':
+                    continue
+                dest = urlsplit(attrs.get('href', ''))
+                if dest.scheme or dest.netloc or not dest.fragment:
+                    continue
+                target = dest.path or filename
+                if target in pages:
+                    self.assertIn(dest.fragment, pages[target].ids(), (filename, attrs['href']))
+
+    def test_inventory_example(self):
+        home = Page('index.html')
+        controls = {a['aria-controls'] for tag, a in home.tags
+                    if tag == 'button' and 'aria-pressed' in a}
+        self.assertEqual(controls, {'stock-weeks', 'stock-cost'})
+        self.assertTrue(controls <= home.ids())
+        self.assertTrue(any('Fictional data' in a.get('data-en', '') and
+                            'Datos ficticios' in a.get('data-es', '') for _, a in home.tags))

@@ -1,4 +1,4 @@
-/* Shared layout for the three practices on the Services page. */
+/* Shared layout for the practices on the Services page. */
 .services-page {
   --service-rule: #d3dbe4;
   --service-accent: #93482d;
@@ -181,4 +181,24 @@
   .service-process ol { grid-template-columns: 1fr; gap: 1rem; }
   .practice-list .project-example { grid-template-columns: 1fr; gap: .75rem; }
   .project-thumb { width: min(100%, 20rem); aspect-ratio: 2.05; }
+}
+
+/* Business questions and the specific deliverable for each engagement. */
+.services-page .services-hero {padding:clamp(2.5rem,4.5vw,4rem) 0}
+.service-nav {gap:.75rem}
+.service-jump {font-size:.975rem}
+.offering {display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:clamp(2rem,5vw,4.5rem);border-top:1px solid #c8d2dd;padding:1.75rem 0}
+.offering:last-child {padding-bottom:0}
+.offering h3 {font:400 clamp(1.65rem,2.3vw,2rem)/1.14 var(--serif);letter-spacing:-.035em;text-wrap:balance}
+.offering h4 {font-size:1.17rem;line-height:1.35;margin:0;letter-spacing:-.015em}
+.offering p {color:var(--muted);margin:.6rem 0 .75rem}
+.inquiry-links {display:flex;flex-wrap:wrap;gap:.6rem 1.6rem}
+.service-practice#evaluation,.service-practice#digital {background:#f4f6f8}
+.service-practice#analytics,.service-process {background:white}
+@media(max-width:800px){
+ .offering {grid-template-columns:1fr;gap:.1rem}
+ .offering h3 {text-wrap:initial}
+ .offering h4 {font-size:1.0625rem}
+ .service-nav {gap:.6rem}
+ .service-jump {padding:.65rem .85rem}
 }

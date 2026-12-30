@@ -1,11 +1,10 @@
 # Andes Applied Research
 
-A bilingual consulting website, rooted in Quito and organized around **three service areas**:
+A bilingual consultancy based in Quito. The homepage introduces business analytics and automation for small and midsize companies, followed by a fictional inventory example, independent applications and the team's research experience.
 
-1. **Evaluation & impact** — led by Clemencia Vela, MSc. Independent programme evaluation, climate adaptation, biodiversity, stakeholder insight and institutional learning.
-2. **Data & geospatial analytics** — led by Jay Oliver. Data engineering, machine learning, remote sensing, GIS and analytical applications.
-
-3. **Digital development** — Jay Oliver develops geospatial applications, dashboards, and bilingual websites. The [digital project showcase](services.html#digital) includes PredioAI and ObraMétrica.
+- [SME consulting](services.html#business) covers business intelligence, process automation, inventory and operations, market studies, and site selection. Engagements can start with a diagnostic, a custom project or monthly support.
+- [Evaluation and environmental advisory](services.html#evaluation) is led by Clemencia Vela, MSc.
+- [Data science and geospatial analysis](services.html#analytics) and [digital development](services.html#digital) are led by Jay Oliver.
 
 **Public site:** https://jayjayanton.github.io/Andes-Applied-Research/
 
@@ -13,13 +12,13 @@ A bilingual consulting website, rooted in Quito and organized around **three ser
 
 The shared design system lives in `css/site.css`; the whole site uses **midnight navy, cobalt, pale blue and copper** to avoid resembling PredioAI's green identity.
 
-- `index.html`: clear offering, outcomes, selected evidence and people.
-- `services.html`: six tightly defined service capabilities and practical delivery methods.
+- `index.html`: service overview, interactive inventory example (js/retail.js, css/retail.css), tools and team experience.
+- `services.html`: business problems, deliverables, specialist services and project process.
 - `projects.html` and `js/projects.js`: searchable bilingual case library. Case roles are attributed to individuals and not automatically presented as Andes Applied Research institutional clients.
 - `about.html`: two principal profiles and master CV links.
 - `publications.html`: research and reports with author/role credit.
 - `countries.html`: concise regional experience (not current office locations).
-- `contact.html`: direct contact routes by practice.
+- `contact.html`: direct contacts and topic-specific email drafts. Pass `?service=operations&lang=es` for an example. `js/inquiry.js` reads the existing public email links and opens a draft in the visitor’s email app. There is no server submission.
 - `js/main.js`: accessible navigation, English/Spanish switch and persisted preference.
 
 All principal public pages have translations using `data-en` and `data-es`. The switch updates page text, page titles, search inputs and internal language links. Project records include bilingual titles and project descriptions.
