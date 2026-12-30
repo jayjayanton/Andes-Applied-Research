@@ -166,7 +166,7 @@ footer .copyright {color:#b6c3d9;font-size:.8125rem}
 .motif-location i:nth-child(2) {width:9px;height:9px;border:2px solid currentColor;border-radius:50%;top:8px;left:14px}
 .motif-location i:nth-child(3) {width:19px;height:2px;background:currentColor;bottom:0;left:9px}
 .home-page .section {padding:clamp(3rem,5vw,4.5rem) 0}
-.home-page .section h2,.diagnostic h2,.direct-contacts h2 {font:400 clamp(2.05rem,3.65vw,3.15rem)/1.1 var(--serif);letter-spacing:-.035em;text-wrap:balance}
+.home-page .section h2,.project-contact h2,.direct-contacts h2 {font:400 clamp(2.05rem,3.65vw,3.15rem)/1.1 var(--serif);letter-spacing:-.035em;text-wrap:balance}
 .digital-section .project-feature {border-radius:.65rem}
 .digital-section .project-category {font-size:.8125rem}
 .digital-section .project-description p:not(.project-category) {margin:.1rem 0 1.15rem}
@@ -175,11 +175,11 @@ footer .copyright {color:#b6c3d9;font-size:.8125rem}
 .expertise article {display:flex;flex-direction:column;align-items:flex-start;border-top:1px solid #b9c8d7;padding-top:1.55rem}
 .expertise .section-head {align-items:center}
 .expertise h2 {margin:0}
-.diagnostic {background:#19334f;color:white;padding:clamp(2.6rem,4.5vw,4rem) 0}
-.diagnostic .container,.email-start .container {display:flex;align-items:center;justify-content:space-between;gap:2rem}
-.diagnostic p {max-width:66ch;margin-bottom:0;color:#e3edf7}
-.diagnostic .button {flex-shrink:0;background:#fff;color:var(--navy);border-color:white}
-.diagnostic .button:hover {background:#dfe7f1}
+.project-contact {background:#19334f;color:white;padding:clamp(2.6rem,4.5vw,4rem) 0}
+.project-contact .container,.email-start .container {display:flex;align-items:center;justify-content:space-between;gap:2rem}
+.project-contact p {max-width:66ch;margin-bottom:0;color:#e3edf7}
+.project-contact .button {flex-shrink:0;background:#fff;color:var(--navy);border-color:white}
+.project-contact .button:hover {background:#dfe7f1}
 @media (max-width:1000px){
   .andes-hero .hero-copy {max-width:66%}
   .andes-hero::before {background:linear-gradient(90deg,#091c32ed,#0b1e33ba 48%,#0c203326 84%)}
@@ -192,7 +192,7 @@ footer .copyright {color:#b6c3d9;font-size:.8125rem}
   .business-grid .motif {grid-column:1;grid-row:1/4;transform:scale(.88);transform-origin:top left}
   .business-grid article+article {border-left:none;padding-left:0;border-top:1px solid var(--rule);padding-top:1.6rem}
   .business-grid p {margin-bottom:.65rem}
-  .diagnostic .container,.email-start .container {flex-direction:column;align-items:start;gap:1.5rem}
+  .project-contact .container,.email-start .container {flex-direction:column;align-items:start;gap:1.5rem}
 }
 @media (max-width:760px){
   .andes-hero {background-position:65% 30%;padding:3.8rem 0}

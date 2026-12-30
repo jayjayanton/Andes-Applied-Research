@@ -32,8 +32,26 @@ class BusinessTests(unittest.TestCase):
                     if destination.path == 'contact.html':
                         linked.update(parse_qs(destination.query).get('service', []))
         self.assertEqual(options, linked)
-        self.assertTrue({'diagnostic', 'reporting', 'automation', 'operations',
-                         'markets', 'locations', 'support', 'evaluation'} <= options)
+        self.assertEqual(options, {
+            'general', 'automation', 'operations', 'markets', 'locations',
+            'support', 'analytics', 'digital', 'evaluation',
+        })
+
+    def test_service_scope(self):
+        offerings = {a['id'] for tag, a in Page('services.html').tags
+                     if tag == 'article' and a.get('class') == 'offering'}
+        self.assertEqual(offerings, {
+            'automation', 'operations', 'markets', 'locations', 'support',
+        })
+        for page in ROOT.glob('*.html'):
+            content = page.read_text(encoding='utf-8').lower()
+            for phrase in ('business consulting', 'business analytics',
+                           'business intelligence', 'business diagnostic',
+                           'profitability', 'profit margins', 'consultoría empresarial',
+                           'inteligencia de negocios', 'diagnóstico empresarial',
+                           'rentabilidad', 'márgenes de ganancia'):
+                with self.subTest(page=page.name, phrase=phrase):
+                    self.assertNotIn(phrase, content)
 
     def test_internal_fragments(self):
         pages = {p.name: Page(p.name) for p in ROOT.glob('*.html')}

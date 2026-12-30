@@ -1,8 +1,8 @@
 # Andes Applied Research
 
-A bilingual consultancy based in Quito. The homepage introduces business analytics and automation for small and midsize companies, followed by a fictional inventory example, independent applications and the team's research experience.
+A bilingual consultancy based in Quito. The homepage introduces data, mapping and automation services for small and midsize companies, followed by a fictional inventory example, independent applications and the team's research experience.
 
-- [SME consulting](services.html#business) covers business intelligence, process automation, inventory and operations, market studies, and site selection. Engagements can start with a diagnostic, a custom project or monthly support.
+- [Data services for SMEs](services.html#business) cover process automation, inventory and delivery tracking, market research, site selection and monthly reporting support. Jay Oliver leads this work.
 - [Evaluation and environmental advisory](services.html#evaluation) is led by Clemencia Vela, MSc.
 - [Data science and geospatial analysis](services.html#analytics) and [digital development](services.html#digital) are led by Jay Oliver.
 
@@ -13,7 +13,7 @@ A bilingual consultancy based in Quito. The homepage introduces business analyti
 The shared design system lives in `css/site.css`; the whole site uses **midnight navy, cobalt, pale blue and copper** to avoid resembling PredioAI's green identity.
 
 - `index.html`: service overview, interactive inventory example (js/retail.js, css/retail.css), tools and team experience.
-- `services.html`: business problems, deliverables, specialist services and project process.
+- `services.html`: technical services for small businesses, deliverables, specialist services and project process.
 - `projects.html` and `js/projects.js`: searchable bilingual case library. Case roles are attributed to individuals and not automatically presented as Andes Applied Research institutional clients.
 - `about.html`: two principal profiles and master CV links.
 - `publications.html`: research and reports with author/role credit.
