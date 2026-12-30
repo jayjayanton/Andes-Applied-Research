@@ -28,3 +28,17 @@
   .stock-bars i {grid-area:2 / 1 / 3 / -1;height:.5rem}
   .stock-switch button {font-size:.875rem;overflow-wrap:anywhere}
 }
+
+/* Public market research examples */
+.home-page .market-examples {background:white;padding-block:clamp(2.5rem,4vw,3.75rem)}
+.market-examples .section-head {margin-bottom:1.6rem}
+.market-examples .grid article {border-top:2px solid var(--copper);padding-top:1.3rem}
+.market-examples .grid .market-place {color:var(--copper);font-weight:650;font-size:.9rem;letter-spacing:.055em;margin:0 0 .6rem;text-transform:uppercase}
+.market-examples h3 {text-wrap:balance}
+.market-examples .section-head .text-link {flex-shrink:0}
+.market-examples + .service-strip {border-top:1px solid var(--rule)}
+@media(max-width:900px) {
+  .market-examples .section-head {display:block}
+  .market-examples .section-head h2 {margin-bottom:.65rem}
+  .market-examples .grid {gap:1.8rem}
+}

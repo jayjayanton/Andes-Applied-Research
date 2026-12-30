@@ -66,6 +66,17 @@ class BusinessTests(unittest.TestCase):
                 if target in pages:
                     self.assertIn(dest.fragment, pages[target].ids(), (filename, attrs['href']))
 
+    def test_public_market_examples(self):
+        home = Page('index.html')
+        links = {a.get('href') for tag, a in home.tags if tag == 'a'}
+        catalogue = (ROOT / 'js/projects.js').read_text(encoding='utf-8')
+        for destination in ('https://jayjayanton.github.io/atlas-litoral/#campana',
+                            'https://jayjayanton.github.io/atlas-quito/arquitectura.html'):
+            self.assertIn(destination, links)
+            self.assertIn(destination, catalogue)
+        self.assertIn('contact.html?service=markets', links)
+        self.assertIn('market-intelligence', home.ids())
+
     def test_inventory_example(self):
         home = Page('index.html')
         controls = {a['aria-controls'] for tag, a in home.tags

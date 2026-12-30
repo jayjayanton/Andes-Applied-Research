@@ -1,6 +1,48 @@
 const cases = [
   {
     "country": "Ecuador",
+    "year": "2026",
+    "org": "Independent product",
+    "title": "Atlas Litoral · Campaign planning in Guayas and Santa Elena",
+    "titleEs": "Atlas Litoral · Planificación de campañas en Guayas y Santa Elena",
+    "role": "Jay Oliver — Developer",
+    "roleEs": "Jay Oliver — Desarrollador",
+    "focus": [
+      "Rank census areas around Guayaquil and along the coast by population, proximity and the criteria selected for a housing campaign.",
+      "Use observed spending and results to compare cost per qualified inquiry or scheduled visit against a reference area."
+    ],
+    "focusEs": [
+      "Priorice sectores censales de Guayaquil y la Costa según población, cercanía y los criterios elegidos para una campaña inmobiliaria.",
+      "Con el gasto y los resultados observados, compare el costo por consulta calificada o visita agendada frente a una zona de referencia."
+    ],
+    "bucket": "markets",
+    "person": "Jay",
+    "source": "https://jayjayanton.github.io/atlas-litoral/#campana",
+    "sourceType": "application"
+  },
+  {
+    "country": "Ecuador",
+    "year": "2026",
+    "org": "Independent product",
+    "title": "Atlas Quito · Housing market comparisons",
+    "titleEs": "Atlas Quito · Comparación de la oferta inmobiliaria",
+    "role": "Jay Oliver — Developer",
+    "roleEs": "Jay Oliver — Desarrollador",
+    "focus": [
+      "Compare projects by location, development stage and apartment type. Review asking prices per m² by floor alongside listing counts.",
+      "Estimate sales pace only when comparable sales records from two dates are available."
+    ],
+    "focusEs": [
+      "Compare proyectos por ubicación, etapa y tipo de departamento. Revise precios de oferta por m² según el piso y la cantidad de anuncios en cada grupo.",
+      "Estime el ritmo de ventas solo cuando disponga de registros de ventas comparables de dos fechas."
+    ],
+    "bucket": "markets",
+    "person": "Jay",
+    "source": "https://jayjayanton.github.io/atlas-quito/arquitectura.html",
+    "sourceType": "application"
+  },
+  {
+    "country": "Ecuador",
     "year": "2018",
     "org": "University of York · MSc academic research",
     "title": "Socio Bosque — quasi-experimental impact evaluation",
@@ -572,6 +614,7 @@ document.addEventListener("DOMContentLoaded", () => {
   if (!search || !theme || !person || !cards || !count) return;
 
   const themes = [
+    ["markets", "Market intelligence", "Inteligencia de mercado"],
     ["evaluation", "Evaluation", "Evaluación"],
     ["modeling", "Machine learning and prediction", "Aprendizaje automático y predicción"],
     ["geospatial", "GIS and research", "SIG e investigación"],
@@ -671,6 +714,7 @@ document.addEventListener("DOMContentLoaded", () => {
       if (theme.value !== "all" && theme.value !== record.bucket) return false;
       if (person.value !== "all" && person.value !== record.person && !record.contributors?.includes(person.value)) return false;
       const terms = [
+        ...(themes.find(([key]) => key === record.bucket)?.slice(1) ?? []),
         record.title, record.titleEs, record.country, record.countryEs, countryNames[record.country],
         record.year, record.yearEs, record.org, record.orgEs, organizations[record.org],
         record.person, ...(record.contributors || []), record.role, record.roleEs, ...record.focus, ...record.focusEs,

@@ -1,8 +1,8 @@
 # Andes Applied Research
 
-A bilingual consultancy based in Quito. The homepage introduces data, mapping and automation services for small and midsize companies, followed by a fictional inventory example, independent applications and the team's research experience.
+A bilingual consultancy based in Quito. The homepage features [real estate market intelligence](index.html#market-intelligence) with two independent applications. Atlas Litoral helps plan campaign tests, and Atlas Quito compares advertised housing prices. Both applications are in Spanish.
 
-- [Data services for SMEs](services.html#business) cover process automation, inventory and delivery tracking, market research, site selection and monthly reporting support. Jay Oliver leads this work.
+- [Data services for SMEs](services.html#business) cover market intelligence and campaign planning, site selection, process automation, inventory and delivery tracking, and monthly reporting support. Jay Oliver leads this work.
 - [Evaluation and environmental advisory](services.html#evaluation) is led by Clemencia Vela, MSc.
 - [Data science and geospatial analysis](services.html#analytics) and [digital development](services.html#digital) are led by Jay Oliver.
 
