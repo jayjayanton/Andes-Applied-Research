@@ -34,24 +34,38 @@ class BusinessTests(unittest.TestCase):
         self.assertEqual(options, linked)
         self.assertEqual(options, {
             'general', 'automation', 'operations', 'markets', 'locations',
-            'support', 'analytics', 'digital', 'evaluation',
+            'support', 'analytics', 'digital', 'evaluation', 'construction',
         })
 
     def test_service_scope(self):
         offerings = {a['id'] for tag, a in Page('services.html').tags
                      if tag == 'article' and a.get('class') == 'offering'}
         self.assertEqual(offerings, {
-            'automation', 'operations', 'markets', 'locations', 'support',
+            'automation', 'operations', 'markets', 'locations', 'support', 'construction',
         })
         for page in ROOT.glob('*.html'):
             content = page.read_text(encoding='utf-8').lower()
-            for phrase in ('business consulting', 'business analytics',
-                           'business intelligence', 'business diagnostic',
-                           'profitability', 'profit margins', 'consultoría empresarial',
+            for phrase in ('business intelligence', 'business diagnostic',
+                           'business performance diagnostic',
+                           'profitability', 'profit margins',
                            'inteligencia de negocios', 'diagnóstico empresarial',
                            'rentabilidad', 'márgenes de ganancia'):
                 with self.subTest(page=page.name, phrase=phrase):
                     self.assertNotIn(phrase, content)
+
+    def test_services_and_sector_scope(self):
+        services = Page('services.html')
+        headings = {(a['data-en'], a['data-es']) for tag, a in services.tags
+                    if tag in ('h2', 'h3', 'span') and a.get('data-en')}
+        for pair in [('Business consulting and analytics', 'Consultoría y análisis empresarial'),
+                     ('Custom applications', 'Aplicaciones a medida'),
+                     ('Monthly analytics reports', 'Informes mensuales de análisis'),
+                     ('Preliminary construction planning', 'Planificación preliminar de obra')]:
+            self.assertIn(pair, headings)
+        construction = next(a for tag, a in Page('contact.html').tags
+                            if tag == 'option' and a['value'] == 'construction')
+        for attr in ('data-en', 'data-es'):
+            self.assertIn('Ecuador', construction[attr])
 
     def test_internal_fragments(self):
         pages = {p.name: Page(p.name) for p in ROOT.glob('*.html')}
@@ -81,7 +95,7 @@ class BusinessTests(unittest.TestCase):
         home = Page('index.html')
         controls = {a['aria-controls'] for tag, a in home.tags
                     if tag == 'button' and 'aria-pressed' in a}
-        self.assertEqual(controls, {'stock-weeks', 'stock-cost'})
+        self.assertEqual(controls, {'deliveries', 'stock-weeks', 'stock-cost'})
         self.assertTrue(controls <= home.ids())
         self.assertTrue(any('Fictional data' in a.get('data-en', '') and
                             'Datos ficticios' in a.get('data-es', '') for _, a in home.tags))

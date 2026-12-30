@@ -1,10 +1,13 @@
 # Andes Applied Research
 
-A bilingual consultancy based in Quito. The homepage features [real estate market intelligence](index.html#market-intelligence) with two independent applications. Atlas Litoral helps plan campaign tests, and Atlas Quito compares advertised housing prices. Both applications are in Spanish.
+Andes Applied Research offers consulting, digital development and research in English and Spanish.
 
-- [Data services for SMEs](services.html#business) cover market intelligence and campaign planning, site selection, process automation, inventory and delivery tracking, and monthly reporting support. Jay Oliver leads this work.
+- [Business consulting and analytics](services.html#business) covers process automation, market research, monthly analytics reports, inventory and delivery tracking, and site selection. [Preliminary construction planning](services.html#construction) is specific to Ecuador.
+- [Digital development](services.html#digital) covers custom applications, bilingual websites, interactive maps and reporting tools.
+- [Data science and GIS](services.html#analytics) and the practices above are led by Jay Oliver.
 - [Evaluation and environmental advisory](services.html#evaluation) is led by Clemencia Vela, MSc.
-- [Data science and geospatial analysis](services.html#analytics) and [digital development](services.html#digital) are led by Jay Oliver.
+
+The [sample monthly report](index.html#example) uses fictional data. Printing shows all three views. [Real estate research in Ecuador](index.html#market-intelligence) features Atlas Litoral and Atlas Quito. [Construction examples](index.html#digital) feature ObraMétrica and PredioAI.
 
 **Public site:** https://jayjayanton.github.io/Andes-Applied-Research/
 
@@ -12,7 +15,7 @@ A bilingual consultancy based in Quito. The homepage features [real estate marke
 
 The shared design system lives in `css/site.css`; the whole site uses **midnight navy, cobalt, pale blue and copper** to avoid resembling PredioAI's green identity.
 
-- `index.html`: service overview, interactive inventory example (js/retail.js, css/retail.css), tools and team experience.
+- `index.html`: service overview, printable monthly report example (js/retail.js, css/retail.css), tools and team experience.
 - `services.html`: technical services for small businesses, deliverables, specialist services and project process.
 - `projects.html` and `js/projects.js`: searchable bilingual case library. Case roles are attributed to individuals and not automatically presented as Andes Applied Research institutional clients.
 - `about.html`: two principal profiles and master CV links.
